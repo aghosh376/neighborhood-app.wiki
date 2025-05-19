@@ -7,4 +7,9 @@
 - Feature C  
 - Feature D  
 
+| Feature  | Priority | Status   |  
+|----------|----------|----------|  
+| Login    | Must     | Done     |  
+| Payments | Should   | Planned  |  
+
 *(Optionally, use MoSCoW: Must, Should, Could, Won’t)*  
