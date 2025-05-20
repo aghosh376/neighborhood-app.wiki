@@ -1,11 +1,13 @@
 # MVP Overview  
 ### **Core Purpose**  
-[Brief description of the problem your MVP solves.]  
+An app similar to the neighborhood app. 
 
 ### **Goals**  
-- [ ] Goal 1 (e.g., "Validate demand for X")  
-- [ ] Goal 2 (e.g., "Get 100 beta users")  
+- [ ] User creation 
+- [ ] Announcements creation and view
+- [ ] Admin page
+- [ ] Navigation
 
 ### **Success Metrics**  
-- Metric 1 (e.g., "20% user retention after 1 week")  
-- Metric 2 (e.g., "50 signups in the first month")  
+- Login and user creation 
+- Scrolling on pages
