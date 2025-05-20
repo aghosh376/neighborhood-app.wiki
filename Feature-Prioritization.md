@@ -1,15 +1,17 @@
 # Feature Prioritization  
 ### **Must-Have (MVP Core)**  
-1. [ ] Feature A  
-2. [ ] Feature B  
+1. [ ] Login Page  
+2. [ ] Annoucement Page
+3. [ ] Admin Pages
 
 ### **Nice-to-Have (Post-MVP)**  
-- Feature C  
-- Feature D  
+-   
+-  
 
 | Feature  | Priority | Status   |  
 |----------|----------|----------|  
-| Login    | Must     | Done     |  
-| Payments | Should   | Planned  |  
+| Login    | Must     | Planned  |  
+| Annoucements | Must   | Planned  |  
+| Admin    | Must     | Planned  |
 
 *(Optionally, use MoSCoW: Must, Should, Could, Won’t)*  
